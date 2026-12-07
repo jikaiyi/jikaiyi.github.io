@@ -1,6 +1,18 @@
 [
   {
     "code": "",
+    "details": "Qiang Hu, Kaiyi Ji. arXiv preprint arXiv:2611.28995, 2026.",
+    "highlighted": true,
+    "paper": "https://arxiv.org/pdf/2611.28995",
+    "recent": false,
+    "title": "S²LMR: Supervised Sequential Long-Context Multi-Step Retriever",
+    "highlight_group": "llm",
+    "year": "2026",
+    "authors": "Qiang Hu, Kaiyi Ji.",
+    "venue": "arXiv preprint arXiv:2611.28995, 2026."
+  },
+  {
+    "code": "",
     "details": "Jianan Nie, Peiyao Xiao, Kaiyi Ji, Peng Gao. ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2027.",
     "highlighted": false,
     "paper": "assets/papers/kdd27_crystal_mtl.pdf",
@@ -25,7 +37,7 @@
   {
     "code": "https://github.com/Sayantan-world/DICE",
     "details": "Sayantan Pal, Kaiyi Ji, Rohini K Srihari. Conference on Neural Information Processing Systems (NeurIPS) 2026.",
-    "highlighted": true,
+    "highlighted": false,
     "paper": "https://arxiv.org/pdf/2610.04825",
     "recent": false,
     "title": "DICE: Decoupling Capability from Intervention Necessity in LLM Tutoring",
