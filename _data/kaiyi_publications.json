@@ -4,6 +4,7 @@
     "details": "Qiang Hu, Kaiyi Ji. arXiv preprint arXiv:2611.28995, 2026.",
     "highlighted": true,
     "paper": "https://arxiv.org/pdf/2611.28995",
+    "project": "https://fujump.github.io/s2lmr_page/",
     "recent": false,
     "title": "S²LMR: Supervised Sequential Long-Context Multi-Step Retriever",
     "highlight_group": "llm",
