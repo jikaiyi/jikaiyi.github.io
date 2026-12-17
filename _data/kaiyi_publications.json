@@ -1,6 +1,39 @@
 [
   {
     "code": "",
+    "details": "Keqin Che, Zhiyao Zhang, Jia Liu, Kaiyi Ji. International Conference on Learning Representations (ICLR) 2027.",
+    "highlighted": false,
+    "paper": "",
+    "recent": false,
+    "title": "ROWA: A Low-Complexity Adaptive Weight Framework for Multi-Task Learning",
+    "year": "2027",
+    "authors": "Keqin Che, Zhiyao Zhang, Jia Liu, Kaiyi Ji.",
+    "venue": "International Conference on Learning Representations (ICLR) 2027."
+  },
+  {
+    "code": "",
+    "details": "Peiyao Xiao, Anushka Tiwari, Chaosheng Dong, Shaofeng Zou, Kaiyi Ji. International Conference on Learning Representations (ICLR) 2027.",
+    "highlighted": false,
+    "paper": "",
+    "recent": false,
+    "title": "DAPrune: Dual-Adaptive Pruning via Adaptive Ratio and Layer Selection for Large Vision Language Models",
+    "year": "2027",
+    "authors": "Peiyao Xiao, Anushka Tiwari, Chaosheng Dong, Shaofeng Zou, Kaiyi Ji.",
+    "venue": "International Conference on Learning Representations (ICLR) 2027."
+  },
+  {
+    "code": "",
+    "details": "Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong, Xiaoyu Lu, Kaiyi Ji, Haiyang Zhang. International Conference on Learning Representations (ICLR) 2027.",
+    "highlighted": false,
+    "paper": "",
+    "recent": false,
+    "title": "Scale-aware Identifiers for Generative Recommendation",
+    "year": "2027",
+    "authors": "Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong, Xiaoyu Lu, Kaiyi Ji, Haiyang Zhang.",
+    "venue": "International Conference on Learning Representations (ICLR) 2027."
+  },
+  {
+    "code": "",
     "details": "Qiang Hu, Kaiyi Ji. arXiv preprint arXiv:2611.28995, 2026.",
     "highlighted": true,
     "paper": "https://arxiv.org/pdf/2611.28995",
